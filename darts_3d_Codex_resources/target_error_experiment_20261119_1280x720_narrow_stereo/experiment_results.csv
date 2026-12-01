@@ -1,0 +1,2 @@
+condition_id,image_filename,raw_image_filename,true_x_mm,true_y_mm,true_z_mm,predicted_x_mm,predicted_y_mm,predicted_z_mm,error_x_mm,error_y_mm,error_z_mm,abs_error_x_mm,abs_error_y_mm,abs_error_z_mm,position_error_3d_mm,true_distance_3d_mm,error_rate_percent
+1,target_20261119_155402_427672_X+2440.7_Y-43.3_Z+435.0.png,target_20261119_155402_427672_X+2440.7_Y-43.3_Z+435.0_raw.png,2500.000,0.000,455.000,2440.738,-43.337,434.973,-59.262,-43.337,-20.027,59.262,43.337,20.027,76.100,2541.068,2.995

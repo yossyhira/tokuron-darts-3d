@@ -1,0 +1,1 @@
+condition_id,image_filename,raw_image_filename,true_x_mm,true_y_mm,true_z_mm,predicted_x_mm,predicted_y_mm,predicted_z_mm,error_x_mm,error_y_mm,error_z_mm,abs_error_x_mm,abs_error_y_mm,abs_error_z_mm,position_error_3d_mm,true_distance_3d_mm,error_rate_percent

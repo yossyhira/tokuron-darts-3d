@@ -1,0 +1,61 @@
+# 3D target-position measurement geometry for Logicool C615 + ArUco
+# Last updated: 2026-10-29
+# This file is a TEMPLATE. null means UNMEASURED: do not perform pose estimation
+# until every required null value has been replaced by an actual measurement.
+#
+# === Coordinate frame: TARGET FRAME (NOT camera frame) ===
+# Origin (0,0,0) = center of the target FRONT surface.
+# +X = to the RIGHT as seen looking at the front of the target.
+# +Y = DOWN as seen looking at the front of the target.
+# +Z = INTO the target / AWAY from the viewer looking at its front.
+# In this way X cross Y = Z, so the frame is right-handed.
+#
+# Each x/y/z is the center of the BLACK 150 mm square, NOT the center
+# of the A4 paper nor a white margin. Marker sheets must be mounted upright.
+# If markers rotate in-plane, change the implementation to account for
+# their specific orientation. Do not silently assume the corners are aligned.
+#
+# Measuring X/Y: use horizontal/vertical components, NOT a diagonal distance.
+# Measuring Z: difference between the target front surface and the printed
+# marker surface. If marker surface is BEHIND target face, Z is POSITIVE.
+# If it is IN FRONT of target face, Z is NEGATIVE.
+# Use 0 only after verifying that both surfaces really are coplanar.
+
+marker_dictionary: DICT_4X4_50
+target_marker_ids: [40, 41, 42, 43]  # PnP allowlist; IDs 0-3 are ChArUco-only
+marker_black_square_side_mm: 150.0  # REPLACE with the printed measured size if different
+# Nominal diameter; optional reference check, not required by solvePnP.
+target_diameter_mm: 750.0
+
+markers:
+  40:
+    position: top_left
+    x_mm: -485.0      # measured left of target center
+    y_mm: -295.0      # measured above target center
+    z_mm: 0.0         # marker and target front surfaces verified coplanar
+    rotation_deg: 0   # sheet mounted upright; change only after handling orientation
+  41:
+    position: top_right
+    x_mm: 485.0       # measured right of target center
+    y_mm: -300.0      # measured above target center
+    z_mm: 0.0         # marker and target front surfaces verified coplanar
+    rotation_deg: 0
+  42:
+    position: bottom_left
+    x_mm: -485.0      # measured left of target center
+    y_mm: 271.0       # measured below target center
+    z_mm: 0.0         # marker and target front surfaces verified coplanar
+    rotation_deg: 0
+  43:
+    position: bottom_right
+    x_mm: 485.0       # measured right of target center
+    y_mm: 264.0       # measured below target center
+    z_mm: 0.0         # marker and target front surfaces verified coplanar
+    rotation_deg: 0
+
+# THE CAMERA FRAME output by OpenCV is different:
+# +X camera right, +Y camera down, +Z forward from lens.
+# If the camera or robot moves, each press of D estimates a new pose.
+# If the user needs XYZ relative to the ROBOT rather than the CAMERA,
+# a separate camera-to-robot 6DoF calibration (and gimbal angles, if any)
+# MUST be measured and applied. This is NOT assumed here.

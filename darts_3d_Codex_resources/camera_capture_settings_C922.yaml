@@ -1,0 +1,44 @@
+%YAML:1.0
+---
+captured_at: "2026-11-01T16:32:59+09:00"
+camera_name: c922 Pro Stream Webcam
+camera_index_at_capture: 1
+calibration_capture_backend: "Media Foundation"
+settings_query_backend: DirectShow
+opencv_version: "4.10.0"
+requested_width: 1280
+requested_height: 720
+requested_fps: 60
+requested_fourcc: MJPG
+requested_buffer_size: 1
+requested_autofocus: 1
+observed_properties:
+   frame_width: 1280.
+   frame_height: 720.
+   fps: 60.000240000960005
+   fourcc: 844715353.
+   format: -1.
+   mode: -1.
+   brightness: 128.
+   contrast: 128.
+   saturation: 128.
+   hue: -1.
+   gain: 0.
+   gamma: -1.
+   sharpness: 128.
+   backlight: 0.
+   temperature: -1.
+   auto_wb: 1.
+   wb_temperature: -1.
+   exposure: -5.
+   auto_exposure: -1.
+   iris: -1.
+   focus: 0.
+   autofocus: 1.
+   zoom: 100.
+   pan: 0.
+   tilt: 0.
+   roll: -1.
+   buffersize: -1.
+   fourcc_text: YUY2
+note: "Snapshot queried after calibration. Raw values are backend/driver dependent; unsupported controls may read as -1 or 0. Calibration capture used Media Foundation; properties were queried through DirectShow. Requested capture values and lens-control values are the reproducibility baseline."

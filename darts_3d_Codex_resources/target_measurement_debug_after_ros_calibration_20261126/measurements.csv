@@ -1,0 +1,2 @@
+﻿timestamp,image_filename,raw_image_filename,x_distance_mm,y_width_mm,z_height_mm,distance_3d_mm,detected_ids
+20261126_144622_991216,target_20261126_144622_991216_X+2440.5_Y+57.6_Z+422.6.png,target_20261126_144622_991216_X+2440.5_Y+57.6_Z+422.6_raw.png,2440.517,57.590,422.650,2477.513,40 41 42 43

@@ -1,0 +1,40 @@
+%YAML:1.0
+---
+camera_model: C922 Pro Stream Webcam
+calibration_source: ROS-style Windows ChArUco calibrator
+image_width: 1280
+image_height: 720
+dictionary: DICT_4X4_50
+squares_x: 7
+squares_y: 10
+square_length_m: 0.024
+marker_length_m: 0.017000000000000001
+used_image_count: 19
+rms_reprojection_error_px: 0.29801868558309996
+autofocus: 0
+manual_focus: 0.
+zoom: 100
+camera_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 925.10907154791289, 0., 641.14002322016529, 0.,
+       923.10813545835515, 324.90063514189097, 0., 0., 1. ]
+distortion_coefficients: !!opencv-matrix
+   rows: 1
+   cols: 5
+   dt: d
+   data: [ 0.018407093309212898, -0.29157879239292311,
+       -0.0022668740095805225, 0.0036333585004481614,
+       0.22617166030671065 ]
+rectification_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 1., 0., 0., 0., 1., 0., 0., 0., 1. ]
+projection_matrix: !!opencv-matrix
+   rows: 3
+   cols: 4
+   dt: d
+   data: [ 890.5764480886246, 0., 647.18785075931032, 0., 0.,
+       919.25283351533301, 323.33998146829487, 0., 0., 0., 1., 0. ]

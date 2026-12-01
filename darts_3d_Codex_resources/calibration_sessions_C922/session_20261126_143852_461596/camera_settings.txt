@@ -1,0 +1,8 @@
+device=C922 (camera index 0)
+backend=DirectShow
+resolution=1280x720
+fps=60
+fourcc=MJPG
+autofocus=OFF
+focus=0.0
+zoom=100
